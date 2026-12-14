@@ -96,7 +96,7 @@ body{background:#fff;font-family:'Nunito','Cairo',sans-serif}
 @media(max-width:760px){[dir=rtl] .hero-art{clip-path:ellipse(92% 80% at 38% 76%)}}
 
 /* Reference-aligned page composition */
-.hero-art{background-image:linear-gradient(90deg,#dff5ff44,transparent 45%),url('https://digital.ihg.com/is/image/ihg/holiday-inn-grantville-11223186113-4x3');background-position:center;background-size:cover}
+.hero-art{background-color:#64c9f5;background-image:linear-gradient(90deg,#dff5ff 0%,#dff5ffb8 13%,#dff5ff24 42%,transparent 68%),linear-gradient(0deg,#12345b35,transparent 48%),url('https://images.unsplash.com/photo-1509233725247-49e657c54213?auto=format&fit=crop&w=1800&q=90');background-position:center;background-size:cover;background-repeat:no-repeat}
 .hero-art:after{content:none}
 .hero-center-logo{position:absolute;z-index:3;left:2%;top:29%;width:min(48%,560px);height:auto;object-fit:contain;filter:drop-shadow(0 10px 16px #12305a30)}
 .games-page{background:#f1faff}
