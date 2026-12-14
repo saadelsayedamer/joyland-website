@@ -148,3 +148,20 @@ body{background:#fff;font-family:'Nunito','Cairo',sans-serif}
  .games-birthday p{font-size:13px}
 }
 @media(max-width:420px){.games-grid .card-image{height:125px}.games-grid .card-body h3{font-size:15px}}
+
+
+/* Mobile homepage hero: replace the flat dark area behind the headline with an exciting rides photo */
+@media(max-width:760px){
+  .hero{
+    background-color:#073b67;
+    background-image:
+      linear-gradient(180deg,rgba(5,28,54,.72) 0%,rgba(5,35,63,.68) 72%,rgba(5,35,63,.22) 100%),
+      url('https://images.unsplash.com/photo-1509233725247-49e657c54213?auto=format&fit=crop&w=1400&q=90');
+    background-position:center,center 42%;
+    background-size:cover,cover;
+    background-repeat:no-repeat;
+  }
+  .hero-sky{
+    background:linear-gradient(180deg,rgba(4,25,48,.18),rgba(4,25,48,.34));
+  }
+}
