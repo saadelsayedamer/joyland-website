@@ -3,88 +3,98 @@
 <head>
   <meta charset="utf-8">
   <meta name="viewport" content="width=device-width, initial-scale=1">
-  <meta name="theme-color" content="#10151b">
-  <meta name="description" content="Joyland Events & Entertainment — creating extraordinary experiences, events and celebrations.">
-  <title>Joyland | Events & Entertainment</title>
+  <meta name="theme-color" content="#e9f7ff">
+  <meta name="description" content="Joyland — a magical place for games, attractions, celebrations and unforgettable family moments.">
+  <title>Joyland | Fun, Adventure & Unforgettable Moments</title>
   <link rel="preconnect" href="https://fonts.googleapis.com">
   <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
-  <link href="https://fonts.googleapis.com/css2?family=DM+Sans:wght@400;500;600;700&family=Playfair+Display:wght@500;600;700&family=Cairo:wght@400;500;600;700;800&display=swap" rel="stylesheet">
+  <link href="https://fonts.googleapis.com/css2?family=Baloo+2:wght@500;600;700;800&family=Cairo:wght@500;600;700;800&family=Nunito:wght@400;600;700;800;900&display=swap" rel="stylesheet">
   <link rel="stylesheet" href="/styles.css">
 </head>
 <body>
-  <header class="site-header">
-    <a class="brand" href="#home" aria-label="Joyland home"><span class="brand-mark">J</span><span>JOYLAND<small>EVENTS & ENTERTAINMENT</small></span></a>
-    <nav class="desktop-nav" aria-label="Main navigation">
-      <a href="#about" data-en="About" data-ar="من نحن">About</a>
-      <a href="#services" data-en="Services" data-ar="خدماتنا">Services</a>
-      <a href="#work" data-en="Our work" data-ar="أعمالنا">Our work</a>
-      <a href="#contact" data-en="Contact" data-ar="تواصل معنا">Contact</a>
+<header class="header-wrap">
+  <div class="site-header">
+    <a class="brand" href="#home" aria-label="Joyland home">
+      <img src="/joyland-logo.png" alt="Joyland logo" onerror="this.hidden=true;this.nextElementSibling.hidden=false">
+      <span class="brand-fallback" hidden>JoyLand<span>★</span></span>
+    </a>
+    <button class="menu-toggle" id="menuToggle" aria-label="Open navigation">☰</button>
+    <nav class="main-nav" id="mainNav">
+      <a href="#home" data-en="Home" data-ar="الرئيسية">Home</a>
+      <a href="#about" data-en="About Us" data-ar="من نحن">About Us</a>
+      <a href="#attractions" data-en="Attractions" data-ar="الألعاب والفعاليات">Attractions</a>
+      <a href="#prices" data-en="Prices" data-ar="الأسعار">Prices</a>
+      <a href="#gallery" data-en="Gallery" data-ar="المعرض">Gallery</a>
+      <a href="#contact" data-en="Contact" data-ar="اتصل بنا">Contact</a>
     </nav>
     <div class="header-actions">
-      <button class="lang-toggle" id="langToggle" type="button">العربية</button>
-      <a class="header-cta" href="#contact" data-en="Let's talk" data-ar="لنتحدث">Let's talk</a>
-      <button class="menu-toggle" id="menuToggle" aria-label="Open menu">☰</button>
+      <button class="language-toggle" id="langToggle">العربية</button>
+      <a class="pill-button book-top" href="#contact" data-en="🎟 Book Now" data-ar="🎟 احجز تذكرتك">🎟 Book Now</a>
     </div>
-  </header>
-
-  <main>
-    <section class="hero" id="home">
-      <div class="hero-image"></div>
-      <div class="hero-shade"></div>
-      <div class="hero-content">
-        <p class="eyebrow"><span></span><span data-en="WE CREATE MOMENTS THAT MATTER" data-ar="نصنع لحظات لا تُنسى">WE CREATE MOMENTS THAT MATTER</span></p>
-        <h1 data-en="Your vision.<br>Our imagination.<br><em>One unforgettable</em> experience." data-ar="رؤيتك.<br>خيالنا.<br><em>تجربة لا تُنسى</em> تجمعنا.">Your vision.<br>Our imagination.<br><em>One unforgettable</em> experience.</h1>
-        <p class="hero-copy" data-en="From bold brand experiences to beautiful celebrations, we bring people together through moments worth remembering." data-ar="من تجارب العلامات التجارية المبهرة إلى الاحتفالات الاستثنائية، نجمع الناس من خلال لحظات تستحق أن تبقى في الذاكرة.">From bold brand experiences to beautiful celebrations, we bring people together through moments worth remembering.</p>
-        <div class="hero-buttons">
-          <a class="button button-primary" href="#services" data-en="Explore what we do" data-ar="اكتشف خدماتنا">Explore what we do</a>
-          <a class="text-link" href="#work" data-en="Discover our work ↗" data-ar="اكتشف أعمالنا ↗">Discover our work ↗</a>
-        </div>
-      </div>
-      <div class="hero-note"><span>01 / 04</span><span data-en="IDEAS INTO EXPERIENCES" data-ar="من الأفكار إلى التجارب">IDEAS INTO EXPERIENCES</span></div>
-    </section>
-
-    <section class="intro section-pad" id="about">
-      <div class="section-kicker" data-en="A LITTLE ABOUT US" data-ar="نبذة عنا">A LITTLE ABOUT US</div>
-      <div class="intro-grid">
-        <h2 data-en="We make <em>ordinary</em><br>feel extraordinary." data-ar="نحوّل <em>العادي</em><br>إلى شيء استثنائي.">We make <em>ordinary</em><br>feel extraordinary.</h2>
-        <div class="intro-text">
-          <p data-en="Joyland is an events and entertainment partner driven by creativity, thoughtful planning and flawless execution. We turn ambitious ideas into immersive experiences that connect, inspire and delight." data-ar="جويلاند شريكك في تنظيم الفعاليات والترفيه، يجمع بين الإبداع والتخطيط المدروس والتنفيذ المتقن. نحوّل الأفكار الطموحة إلى تجارب تفاعلية تلهم الجمهور وتصنع البهجة.">Joyland is an events and entertainment partner driven by creativity, thoughtful planning and flawless execution. We turn ambitious ideas into immersive experiences that connect, inspire and delight.</p>
-          <a class="under-link" href="#contact" data-en="Get to know us" data-ar="تعرّف علينا">Get to know us <span>↗</span></a>
-        </div>
-      </div>
-    </section>
-
-    <section class="services section-pad" id="services">
-      <div class="section-heading">
-        <div><div class="section-kicker" data-en="WHAT WE DO" data-ar="ماذا نقدم">WHAT WE DO</div><h2 data-en="Made to make<br><em>an impact.</em>" data-ar="تجارب تصنع<br><em>الفرق.</em>">Made to make<br><em>an impact.</em></h2></div>
-        <p data-en="Every detail has a purpose. Every moment has a feeling. We bring them together." data-ar="لكل تفصيلة هدف، ولكل لحظة إحساس. ونحن نجمعهما في تجربة متكاملة.">Every detail has a purpose. Every moment has a feeling. We bring them together.</p>
-      </div>
-      <div class="service-grid">
-        <article class="service-card service-one"><span>01</span><div><h3 data-en="Event Production" data-ar="إنتاج الفعاليات">Event Production</h3><p data-en="From concept and planning to production and showtime." data-ar="من الفكرة والتخطيط إلى الإنتاج والتنفيذ على أرض الواقع.">From concept and planning to production and showtime.</p></div></article>
-        <article class="service-card service-two"><span>02</span><div><h3 data-en="Entertainment" data-ar="الترفيه والعروض">Entertainment</h3><p data-en="Engaging entertainment, performers and audience experiences." data-ar="عروض ترفيهية وفنانون وتجارب تفاعلية للجمهور.">Engaging entertainment, performers and audience experiences.</p></div></article>
-        <article class="service-card service-three"><span>03</span><div><h3 data-en="Brand Experiences" data-ar="تجارب العلامات التجارية">Brand Experiences</h3><p data-en="Creative activations that bring brands closer to people." data-ar="أفكار إبداعية تجعل العلامات التجارية أقرب إلى جمهورها.">Creative activations that bring brands closer to people.</p></div></article>
-      </div>
-    </section>
-
-    <section class="work section-pad" id="work">
-      <div class="section-heading work-heading">
-        <div><div class="section-kicker" data-en="A WORLD OF POSSIBILITIES" data-ar="عالم من الإمكانيات">A WORLD OF POSSIBILITIES</div><h2 data-en="The stage is<br><em>yours.</em>" data-ar="المشهد<br><em>لك.</em>">The stage is<br><em>yours.</em></h2></div>
-        <p data-en="A glimpse of the atmosphere we love to create. Your next big moment could be here." data-ar="لمحة عن الأجواء التي نحب ابتكارها. ربما تكون لحظتك الكبيرة القادمة هنا.">A glimpse of the atmosphere we love to create. Your next big moment could be here.</p>
-      </div>
-      <div class="gallery">
-        <div class="gallery-large"><span>LIVE EXPERIENCES</span></div>
-        <div class="gallery-small"><span>DESIGNED TO INSPIRE</span></div>
-      </div>
-      <p class="gallery-note" data-en="Selected experiences · Portfolio imagery to be updated with Joyland projects" data-ar="تجارب مختارة · سيتم استبدال الصور بمشروعات جويلاند الفعلية">Selected experiences · Portfolio imagery to be updated with Joyland projects</p>
-    </section>
-
-    <section class="contact section-pad" id="contact">
-      <div class="contact-top"><div class="section-kicker" data-en="LET'S MAKE IT HAPPEN" data-ar="لنصنعها معاً">LET'S MAKE IT HAPPEN</div><h2 data-en="Have a moment<br>in mind? <em>Let's create it.</em>" data-ar="لديك فكرة<br>في بالك؟ <em>لنحوّلها إلى واقع.</em>">Have a moment<br>in mind? <em>Let's create it.</em></h2></div>
-      <div class="contact-bottom"><p data-en="Tell us what you're dreaming up. We'd love to hear about it." data-ar="شاركنا فكرتك، يسعدنا أن نسمع منك.">Tell us what you're dreaming up. We'd love to hear about it.</p><a class="button button-light" href="mailto:hello@joyland-events.com">hello@joyland-events.com ↗</a></div>
-    </section>
-  </main>
-
-  <footer><a class="brand footer-brand" href="#home"><span class="brand-mark">J</span><span>JOYLAND<small>EVENTS & ENTERTAINMENT</small></span></a><span>© <span id="year"></span> Joyland. <span data-en="All rights reserved." data-ar="جميع الحقوق محفوظة.">All rights reserved.</span></span><a href="#home" data-en="Back to top ↑" data-ar="العودة للأعلى ↑">Back to top ↑</a></footer>
-  <script src="/script.js"></script>
+  </div>
+</header>
+<main>
+  <section class="hero" id="home">
+    <div class="hero-sky"></div><div class="hero-spark spark-one">✦</div><div class="hero-spark spark-two">★</div>
+    <div class="hero-copy">
+      <span class="eyebrow" data-en="Fun · Adventure · Unforgettable Moments" data-ar="مرح · مغامرة · لحظات لا تُنسى">Fun · Adventure · Unforgettable Moments</span>
+      <h1><span data-en="Welcome to" data-ar="مرحباً بكم في">Welcome to</span><strong>JoyLand!</strong></h1>
+      <p data-en="A magical place where kids laugh, play, and create unforgettable memories!" data-ar="عالم ساحر يضحك فيه الأطفال ويلعبون ويصنعون ذكريات لا تُنسى!">A magical place where kids laugh, play, and create unforgettable memories!</p>
+      <a class="pill-button hero-cta" href="#attractions" data-en="Explore Our Attractions →" data-ar="اكتشف ألعابنا ←">Explore Our Attractions →</a>
+    </div>
+    <div class="hero-art" role="img" aria-label="Colorful amusement park with rides and happy children"></div>
+    <div class="hero-wave"></div>
+  </section>
+  <section class="quick-links" aria-label="Joyland highlights">
+    <a href="#attractions"><span class="quick-icon pink">♜</span><b data-en="Magical Games" data-ar="ألعاب ساحرة">Magical Games</b></a>
+    <a href="#attractions"><span class="quick-icon blue">≋</span><b data-en="Water Slides" data-ar="ألعاب مائية">Water Slides</b></a>
+    <a href="#birthdays"><span class="quick-icon green">🎈</span><b data-en="Fun Celebrations" data-ar="احتفالات ممتعة">Fun Celebrations</b></a>
+    <a href="#attractions"><span class="quick-icon purple">♙</span><b data-en="Indoor Play" data-ar="ألعاب داخلية">Indoor Play</b></a>
+    <a href="#birthdays"><span class="quick-icon orange">♧</span><b data-en="Parties & Events" data-ar="حفلات وفعاليات">Parties & Events</b></a>
+  </section>
+  <section class="section attractions-section" id="attractions">
+    <div class="section-heading">
+      <span class="section-kicker" data-en="LET THE FUN BEGIN" data-ar="هيا نبدأ المرح">LET THE FUN BEGIN</span>
+      <h2 data-en="Our Attractions" data-ar="الألعاب والفعاليات">Our Attractions</h2>
+      <p data-en="Enjoy a variety of rides, games and fun activities for all ages!" data-ar="استمتعوا بمجموعة متنوعة من الألعاب والأنشطة الممتعة لجميع الأعمار!">Enjoy a variety of rides, games and fun activities for all ages!</p>
+    </div>
+    <div class="filter-pills" role="group" aria-label="Attraction categories">
+      <button class="filter active" data-filter="all" data-en="▦ All Games" data-ar="▦ جميع الألعاب">▦ All Games</button>
+      <button class="filter" data-filter="indoor" data-en="♜ Indoor Games" data-ar="♜ الألعاب الهوائية">♜ Indoor Games</button>
+      <button class="filter" data-filter="water" data-en="💧 Water Games" data-ar="💧 الألعاب المائية">💧 Water Games</button>
+      <button class="filter" data-filter="events" data-en="⭐ Events & Activities" data-ar="⭐ الألعاب والأنشطة">⭐ Events & Activities</button>
+      <button class="filter" data-filter="birthday" data-en="🎂 Birthdays" data-ar="🎂 أعياد الميلاد">🎂 Birthdays</button>
+    </div>
+    <div class="attraction-grid">
+      <article class="attraction-card" data-category="events"><div class="card-image ferris"></div><div class="card-body"><h3 data-en="Ferris Wheel" data-ar="عجلة المرح">Ferris Wheel</h3><p data-en="Enjoy a magical view from above." data-ar="استمتع بإطلالة ساحرة من الأعلى.">Enjoy a magical view from above.</p><a href="#contact" data-en="Discover more ←" data-ar="اكتشف المزيد ←">Discover more ←</a></div></article>
+      <article class="attraction-card" data-category="indoor"><div class="card-image castle"></div><div class="card-body"><h3 data-en="Bouncy Castle" data-ar="القلعة الهوائية">Bouncy Castle</h3><p data-en="Jump, play and smile in a safe space." data-ar="اقفز والعب واستمتع بكل أمان.">Jump, play and smile in a safe space.</p><a href="#contact" data-en="Discover more ←" data-ar="اكتشف المزيد ←">Discover more ←</a></div></article>
+      <article class="attraction-card" data-category="water"><div class="card-image slides"></div><div class="card-body"><h3 data-en="Water Slides" data-ar="الألعاب المائية">Water Slides</h3><p data-en="Cool splashes and endless excitement." data-ar="مرح مائي منعش وإثارة لا تنتهي.">Cool splashes and endless excitement.</p><a href="#contact" data-en="Discover more ←" data-ar="اكتشف المزيد ←">Discover more ←</a></div></article>
+      <article class="attraction-card" data-category="events"><div class="card-image clown"></div><div class="card-body"><h3 data-en="Events & Activities" data-ar="الفعاليات والأنشطة">Events & Activities</h3><p data-en="Entertainment, shows and joyful moments." data-ar="عروض ترفيهية وأنشطة ممتعة.">Entertainment, shows and joyful moments.</p><a href="#contact" data-en="Discover more ←" data-ar="اكتشف المزيد ←">Discover more ←</a></div></article>
+    </div>
+  </section>
+  <section class="birthday-banner" id="birthdays">
+    <div class="birthday-art">🎂 🎁 🎈</div>
+    <div><span data-en="MAKE THEIR DAY EXTRA MAGICAL" data-ar="اجعل يومهم أكثر سحراً">MAKE THEIR DAY EXTRA MAGICAL</span><h2 data-en="Birthdays they’ll never forget!" data-ar="أعياد ميلاد لا تُنسى في جوي لاند!">Birthdays they’ll never forget!</h2><p data-en="Celebrate with games, smiles and unforgettable memories." data-ar="احتفلوا بأجمل الأوقات وسط الألعاب والبهجة والذكريات الجميلة.">Celebrate with games, smiles and unforgettable memories.</p></div>
+    <a class="yellow-button" href="#contact" data-en="Book a Party →" data-ar="احجز الآن ←">Book a Party →</a>
+  </section>
+  <section class="section about-section" id="about">
+    <div class="about-art"><span>🎡</span><span>🏰</span><span>🎈</span></div>
+    <div><span class="section-kicker" data-en="WELCOME TO THE FUN SIDE" data-ar="أهلاً بكم في عالم المرح">WELCOME TO THE FUN SIDE</span><h2 data-en="A little more joy. A lot more memories." data-ar="المزيد من الفرح.. والمزيد من الذكريات!">A little more joy. A lot more memories.</h2><p data-en="Joyland brings families together with exciting attractions, playful experiences and celebrations made for sharing. Come as you are and leave with a smile." data-ar="تجمع جوي لاند العائلات من خلال ألعاب مشوقة وتجارب مليئة بالمرح واحتفالات تستحق المشاركة. تعالوا كما أنتم، وغادروا بابتسامة!">Joyland brings families together with exciting attractions, playful experiences and celebrations made for sharing. Come as you are and leave with a smile.</p></div>
+  </section>
+  <section class="section prices-section" id="prices">
+    <div class="section-heading"><span class="section-kicker" data-en="PLAN YOUR VISIT" data-ar="خطط لزيارتك">PLAN YOUR VISIT</span><h2 data-en="Tickets & Prices" data-ar="التذاكر والأسعار">Tickets & Prices</h2><p data-en="Choose the experience that makes your day special." data-ar="اختر التجربة التي تجعل يومك مميزاً.">Choose the experience that makes your day special.</p></div>
+    <div class="price-note"><strong data-en="Pricing information coming soon" data-ar="سيتم الإعلان عن الأسعار قريباً">Pricing information coming soon</strong><span data-en="Contact our team for current packages and group bookings." data-ar="تواصل مع فريقنا لمعرفة الباقات الحالية وحجوزات المجموعات.">Contact our team for current packages and group bookings.</span><a class="pill-button" href="#contact" data-en="Ask about prices" data-ar="استفسر عن الأسعار">Ask about prices</a></div>
+  </section>
+  <section class="section gallery-section" id="gallery">
+    <div class="section-heading"><span class="section-kicker" data-en="SMILES IN EVERY FRAME" data-ar="ابتسامات في كل صورة">SMILES IN EVERY FRAME</span><h2 data-en="Joyland Gallery" data-ar="معرض جوي لاند">Joyland Gallery</h2></div>
+    <div class="gallery-grid"><div class="gallery-photo g1"></div><div class="gallery-photo g2"></div><div class="gallery-photo g3"></div><div class="gallery-photo g4"></div></div>
+  </section>
+  <section class="contact-section" id="contact">
+    <div><span class="section-kicker" data-en="YOUR NEXT ADVENTURE STARTS HERE" data-ar="مغامرتك القادمة تبدأ هنا">YOUR NEXT ADVENTURE STARTS HERE</span><h2 data-en="Ready for a day full of joy?" data-ar="مستعدون ليوم مليء بالفرح؟">Ready for a day full of joy?</h2><p data-en="Get in touch to plan your visit, ask about prices or book a celebration." data-ar="تواصل معنا لتخطيط زيارتك أو الاستفسار عن الأسعار أو حجز احتفالك.">Get in touch to plan your visit, ask about prices or book a celebration.</p></div>
+    <a class="pill-button contact-button" href="mailto:admin@joy-land-events.com" data-en="Contact Joyland ✉" data-ar="تواصل مع جوي لاند ✉">Contact Joyland ✉</a>
+  </section>
+</main>
+<footer><a class="footer-brand" href="#home">JoyLand <span>★</span></a><p>© <span id="year"></span> Joyland. <span data-en="All rights reserved." data-ar="جميع الحقوق محفوظة.">All rights reserved.</span></p><a href="#home" data-en="Back to top ↑" data-ar="للأعلى ↑">Back to top ↑</a></footer>
+<script src="/script.js"></script>
 </body>
 </html>
