@@ -1,0 +1,66 @@
+<!doctype html>
+<html lang="ar" dir="rtl">
+<head>
+  <meta charset="utf-8">
+  <meta name="viewport" content="width=device-width, initial-scale=1">
+  <meta name="theme-color" content="#dff4ff">
+  <meta name="description" content="اكتشف الألعاب والفعاليات في جوي لاند. عالم من المرح والمغامرة للأطفال والعائلات.">
+  <title>الألعاب والفعاليات | جوي لاند</title>
+  <link rel="preconnect" href="https://fonts.googleapis.com">
+  <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
+  <link href="https://fonts.googleapis.com/css2?family=Baloo+2:wght@500;600;700;800&family=Cairo:wght@500;600;700;800;900&family=Nunito:wght@400;600;700;800;900&display=swap" rel="stylesheet">
+  <link rel="stylesheet" href="/styles.css">
+  <link rel="stylesheet" href="/reference-overrides.css?v=2">
+</head>
+<body class="games-page">
+<header class="header-wrap">
+  <div class="site-header">
+    <a class="brand" href="/" aria-label="الرئيسية - جوي لاند"><img src="/joyland-logo.png.png" alt="شعار جوي لاند"></a>
+    <button class="menu-toggle" id="menuToggle" aria-label="فتح القائمة">☰</button>
+    <nav class="main-nav" id="mainNav">
+      <a href="/" data-en="Home" data-ar="الرئيسية">الرئيسية</a>
+      <a class="current" href="/games.html" data-en="Attractions" data-ar="الألعاب والفعاليات">الألعاب والفعاليات</a>
+      <a href="/#prices" data-en="Prices" data-ar="الأسعار">الأسعار</a>
+      <a href="/#birthdays" data-en="Birthdays" data-ar="أعياد الميلاد">أعياد الميلاد</a>
+      <a href="/#gallery" data-en="Gallery" data-ar="المعرض">المعرض</a>
+      <a href="/#contact" data-en="Contact" data-ar="اتصل بنا">اتصل بنا</a>
+    </nav>
+    <div class="header-actions"><a class="pill-button book-top" href="/#contact">♧ احجز تذكرتك</a></div>
+  </div>
+</header>
+<main>
+  <section class="games-hero">
+    <div class="games-hero-art games-kids" role="img" aria-label="أطفال يستمتعون في جوي لاند"></div>
+    <div class="games-hero-copy">
+      <span class="section-kicker">عالم من المرح والمغامرة في جوي لاند</span>
+      <h1>الألعاب والفعاليات</h1>
+      <p>اكتشف عالماً مليئاً بالمرح والمغامرات واللحظات التي لا تُنسى!</p>
+    </div>
+    <div class="games-hero-art games-castle" role="img" aria-label="قلعة وألعاب ملونة"></div>
+  </section>
+  <section class="games-catalog" id="games">
+    <div class="games-filters" role="group" aria-label="تصنيف الألعاب">
+      <button class="filter active" data-filter="all">جميع الألعاب　▦</button>
+      <button class="filter" data-filter="indoor">الألعاب الهوائية　🏰</button>
+      <button class="filter" data-filter="water">الألعاب المائية　💧</button>
+      <button class="filter" data-filter="events">الفعاليات والأنشطة　⭐</button>
+      <button class="filter" data-filter="birthday">أعياد الميلاد　🎂</button>
+    </div>
+    <div class="attraction-grid games-grid">
+      <article class="attraction-card" data-category="events"><div class="card-image clown"></div><div class="card-body"><h3>الفعاليات والأنشطة</h3><p>عروض ترفيهية وأنشطة ممتعة</p><a href="/#contact">المزيد ←</a></div></article>
+      <article class="attraction-card" data-category="water"><div class="card-image slides"></div><div class="card-body"><h3>الألعاب المائية</h3><p>مرح مائي لا ينتهي</p><a href="/#contact">المزيد ←</a></div></article>
+      <article class="attraction-card" data-category="indoor"><div class="card-image castle"></div><div class="card-body"><h3>القلعة الهوائية</h3><p>اقفز، العب، واستمتع بكل أمان</p><a href="/#contact">المزيد ←</a></div></article>
+      <article class="attraction-card" data-category="events"><div class="card-image ferris"></div><div class="card-body"><h3>عجلة المرح</h3><p>استمتع بإطلالة ساحرة على جوي لاند</p><a href="/#contact">المزيد ←</a></div></article>
+    </div>
+  </section>
+  <section class="birthday-banner games-birthday" id="birthdays">
+    <div class="birthday-art">🎁　🎂　🎈</div>
+    <div><span>لحظات تستحق الاحتفال</span><h2>أعياد ميلاد لا تُنسى في جوي لاند!</h2><p>احتفل بعيد ميلاد طفلك في أجواء مليئة بالمرح والبهجة</p></div>
+    <a class="yellow-button" href="/#contact">احجز الآن ←</a>
+  </section>
+  <section class="games-contact"><h2>جاهزون ليوم مليء بالمرح؟</h2><p>تواصل معنا لمعرفة التفاصيل والحجوزات.</p><a class="pill-button" href="mailto:admin@joy-land-events.com">اتصل بنا</a></section>
+</main>
+<footer><a class="footer-brand" href="/">JoyLand <span>★</span></a><p>© <span id="year"></span> Joyland. جميع الحقوق محفوظة.</p><a href="#games">للأعلى ↑</a></footer>
+<script src="/script.js"></script>
+</body>
+</html>
