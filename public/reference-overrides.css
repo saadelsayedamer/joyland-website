@@ -402,3 +402,95 @@ body{background:#fff;font-family:'Nunito','Cairo',sans-serif}
 @media(prefers-reduced-motion:reduce){
   .hero h1 span,.hero h1 strong{animation:none !important;filter:none !important;transform:none !important}
 }
+
+
+/* Mobile attraction cards: compact, balanced, flat, with one-line CTAs */
+@media(max-width:760px){
+  .attraction-grid,
+  .games-grid{
+    grid-template-columns:repeat(2,minmax(0,1fr)) !important;
+    align-items:stretch;
+    gap:12px !important;
+  }
+  .attraction-card{
+    display:flex;
+    flex-direction:column;
+    min-width:0;
+    height:100%;
+    border:1px solid #e2eaf2 !important;
+    border-radius:0 !important;
+    box-shadow:none !important;
+    transform:none !important;
+    transition:none !important;
+    overflow:hidden;
+  }
+  .attraction-card:hover{
+    transform:none !important;
+    box-shadow:none !important;
+  }
+  .attraction-card .card-image{
+    flex:0 0 auto;
+    width:100%;
+    height:auto !important;
+    aspect-ratio:4 / 3;
+    background-size:cover;
+    background-position:center;
+  }
+  .attraction-card .card-body{
+    display:flex;
+    flex:1 1 auto;
+    flex-direction:column;
+    align-items:center;
+    justify-content:flex-start;
+    min-width:0;
+    padding:10px 8px 12px !important;
+    text-align:center;
+  }
+  .attraction-card .card-body h3{
+    width:100%;
+    min-height:2.25em;
+    margin:0 0 5px !important;
+    font-size:clamp(15px,4vw,17px) !important;
+    line-height:1.12;
+    display:-webkit-box;
+    -webkit-box-orient:vertical;
+    -webkit-line-clamp:2;
+    overflow:hidden;
+  }
+  .attraction-card .card-body p{
+    width:100%;
+    min-height:2.55em;
+    margin:0 0 9px !important;
+    font-size:11px !important;
+    line-height:1.3;
+    display:-webkit-box;
+    -webkit-box-orient:vertical;
+    -webkit-line-clamp:2;
+    overflow:hidden;
+  }
+  .attraction-card .card-body a{
+    display:inline-flex;
+    flex:0 0 auto;
+    align-items:center;
+    justify-content:center;
+    align-self:center;
+    max-width:100%;
+    padding:8px 11px !important;
+    margin-top:auto;
+    border-radius:0 !important;
+    font-size:11px !important;
+    line-height:1.1;
+    white-space:nowrap !important;
+    word-break:keep-all;
+    overflow:hidden;
+    text-overflow:clip;
+  }
+}
+@media(max-width:420px){
+  .attraction-grid,.games-grid{gap:10px !important}
+  .attraction-card .card-image{aspect-ratio:4 / 3}
+  .attraction-card .card-body{padding:9px 6px 10px !important}
+  .attraction-card .card-body h3{font-size:15px !important}
+  .attraction-card .card-body p{font-size:10.5px !important}
+  .attraction-card .card-body a{font-size:10px !important;padding:8px 9px !important}
+}
