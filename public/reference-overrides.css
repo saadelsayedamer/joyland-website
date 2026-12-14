@@ -96,7 +96,7 @@ body{background:#fff;font-family:'Nunito','Cairo',sans-serif}
 @media(max-width:760px){[dir=rtl] .hero-art{clip-path:ellipse(92% 80% at 38% 76%)}}
 
 /* Reference-aligned page composition */
-.hero-art{background-image:linear-gradient(90deg,#dff5ff44,transparent 45%),url('https://images.unsplash.com/photo-1513883049090-d0b7439799bf?auto=format&fit=crop&w=1500&q=85');background-position:center;background-size:cover}
+.hero-art{background-image:linear-gradient(90deg,#dff5ff44,transparent 45%),url('https://digital.ihg.com/is/image/ihg/holiday-inn-grantville-11223186113-4x3');background-position:center;background-size:cover}
 .hero-art:after{content:none}
 .hero-center-logo{position:absolute;z-index:3;left:2%;top:29%;width:min(48%,560px);height:auto;object-fit:contain;filter:drop-shadow(0 10px 16px #12305a30)}
 .games-page{background:#f1faff}
@@ -105,7 +105,7 @@ body{background:#fff;font-family:'Nunito','Cairo',sans-serif}
 .games-hero-copy h1{font-family:'Baloo 2','Cairo',sans-serif;color:#ed0878;font-size:clamp(38px,4.5vw,62px);line-height:1.12;margin:12px 0;text-shadow:2px 3px #fff}
 .games-hero-copy p{font-size:18px;font-weight:800;color:#102d63;margin:0}
 .games-hero-art{height:260px;background-size:cover;background-position:center;border-radius:48% 48% 28% 28%;box-shadow:0 12px 30px #1b75a533}
-.games-kids{background-image:url('https://images.unsplash.com/photo-1516627145497-ae6968895b74?auto=format&fit=crop&w=900&q=85')}
+.games-kids{background-image:url('https://digital.ihg.com/is/image/ihg/holiday-inn-grantville-11223186113-4x3')}
 .games-castle{background-image:url('https://images.unsplash.com/photo-1564429238817-393bd4286b2d?auto=format&fit=crop&w=900&q=85')}
 .games-catalog{padding:30px 5vw 20px;background:#fff}
 .games-filters{display:flex;justify-content:center;gap:12px;flex-wrap:wrap;margin:0 auto 28px}
