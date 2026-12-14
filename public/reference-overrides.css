@@ -1,0 +1,96 @@
+/* Joyland reference redesign — bright, playful amusement-park direction */
+:root{
+  --pink:#ed0878;--blue:#159fdf;--navy:#102d63;--sky:#dff4ff;--ink:#102d5b;
+  --yellow:#ffd21f;--green:#45b96a;--shadow:0 10px 28px #16477b18;
+}
+body{background:#fff;font-family:'Nunito','Cairo',sans-serif}
+.header-wrap{top:18px;padding-inline:4.5vw}
+.site-header{max-width:1440px;height:94px;padding:8px 34px;background:#fffffff2;border:1px solid #fff;border-radius:60px;box-shadow:0 12px 34px #14558b20}
+.brand{width:190px}.brand img{width:164px;height:78px;object-fit:contain}
+.main-nav{gap:clamp(14px,2.4vw,36px);font-size:15px;color:#102d5b}
+.main-nav a{position:relative}.main-nav a:hover{color:var(--pink)}
+.main-nav a:hover:after{content:"";position:absolute;bottom:2px;left:0;right:0;height:3px;border-radius:5px;background:var(--pink)}
+.hero{
+  min-height:690px;height:min(790px,90vh);padding:155px 8.5vw 90px;
+  background:linear-gradient(180deg,#9edcff 0%,#dff5ff 65%,#fff 100%);
+}
+.hero-sky{
+  background:
+    radial-gradient(ellipse at 7% 22%,#fff 0 5%,transparent 5.5%),
+    radial-gradient(ellipse at 15% 19%,#fff 0 7%,transparent 7.5%),
+    radial-gradient(ellipse at 86% 13%,#fff 0 6%,transparent 6.5%),
+    radial-gradient(ellipse at 94% 18%,#fff 0 8%,transparent 8.5%),
+    linear-gradient(180deg,#8bd2ff55,transparent 70%);
+}
+.hero-copy{max-width:470px;margin-top:12px}
+.eyebrow{background:var(--pink);padding:10px 20px;font-size:14px;letter-spacing:.1px}
+.hero h1{font-size:clamp(52px,5.5vw,78px);line-height:.98;color:#102d63;letter-spacing:-1px;margin:22px 0 12px}
+.hero h1 strong{color:#ed0878;text-shadow:2px 3px 0 #fff,4px 5px 0 #ffca26}
+.hero-copy p{font-size:19px;line-height:1.5;color:#102d5b;font-weight:800}
+.hero-art{
+  right:0;top:0;width:60%;height:100%;opacity:1;clip-path:ellipse(83% 83% at 78% 50%);
+  background:
+    radial-gradient(ellipse at 80% 84%,#ffcb31 0 9%,transparent 9.5%),
+    radial-gradient(ellipse at 69% 76%,#f04b9c 0 7%,transparent 7.5%),
+    radial-gradient(ellipse at 60% 68%,#fff 0 3%,transparent 3.5%),
+    radial-gradient(ellipse at 42% 42%,#f8c4ef 0 10%,transparent 10.5%),
+    radial-gradient(ellipse at 54% 42%,#ffd84c 0 13%,transparent 13.5%),
+    linear-gradient(145deg,#68c9f5 0%,#d3f4ff 42%,#7bd2ee 70%,#28a8d8 100%);
+}
+.hero-art:before{
+  content:"";position:absolute;inset:0;
+  background:
+    linear-gradient(165deg,transparent 0 60%,#46b86c 60.5% 67%,transparent 67.5%),
+    radial-gradient(ellipse at 20% 85%,#54c46d 0 16%,transparent 16.5%),
+    radial-gradient(ellipse at 92% 78%,#49bd6b 0 18%,transparent 18.5%),
+    repeating-linear-gradient(90deg,transparent 0 12%,#ffffff18 12.2% 12.5%);
+}
+.hero-art:after{
+  content:"🎡   🏰   🎢\A   🎠   🎈";
+  white-space:pre;position:absolute;inset:0;display:flex;align-items:center;justify-content:center;
+  text-align:center;font-size:clamp(64px,8vw,118px);line-height:1.55;
+  text-shadow:0 8px 15px #14558b30;background:linear-gradient(90deg,#dff5ff30,transparent 55%);
+}
+.hero-spark{display:none}
+.hero-wave{height:48px}
+.quick-links{max-width:1320px;padding:28px 22px 38px}
+.quick-links a{min-height:112px;font-size:14px}
+.quick-icon{width:78px;height:78px;font-size:36px;background:#fff;box-shadow:0 4px 12px #16477b0d}
+.attractions-section{padding-top:62px;background:#eff9ff}
+.section-heading h2{font-size:clamp(36px,4vw,54px)}
+.filter-pills{margin:26px 0 32px}
+.filter{padding:12px 22px;border:1px solid #dce7f5;box-shadow:0 3px 9px #16477b0a}
+.attraction-grid{max-width:1360px;gap:20px}
+.attraction-card{border:2px solid #e5edf7;border-radius:22px;box-shadow:0 8px 20px #16477b14}
+.card-image{height:215px}
+.card-body{padding:18px 16px 21px}
+.card-body h3{font-size:23px}
+.card-body a{padding:10px 27px}
+.birthday-banner{margin:22px 4vw 58px;border-radius:25px;padding:28px 4vw}
+.about-art{background:linear-gradient(135deg,#c9efff,#fff1f8 55%,#fff7d7)}
+@media(max-width:1050px){
+  .site-header{padding:8px 22px}.brand{width:145px}.brand img{width:135px}
+  .hero-copy{max-width:410px}.hero-art{width:58%}
+}
+@media(max-width:760px){
+  .header-wrap{top:10px;padding:0 3vw}
+  .site-header{height:76px;border-radius:44px;padding:6px 14px;gap:10px}
+  .brand img{width:112px;height:60px}
+  .hero{min-height:790px;height:auto;padding:140px 7vw 315px;background:linear-gradient(180deg,#9bdcff,#e6f7ff 68%,#fff)}
+  .hero-copy{max-width:100%;margin:0}
+  .hero h1{font-size:clamp(48px,13vw,60px);line-height:1}
+  .hero-copy p{font-size:17px;max-width:350px}
+  .hero-art{top:auto;bottom:0;right:0;width:100%;height:325px;clip-path:ellipse(92% 80% at 62% 76%)}
+  .hero-art:after{font-size:70px;line-height:1.5}
+  .quick-links{padding:22px 10px 28px}
+  .quick-icon{width:62px;height:62px;font-size:29px}
+  .card-image{height:150px}
+}
+@media(max-width:420px){
+  .hero{min-height:760px;padding-bottom:300px}
+  .hero-art{height:305px}
+  .hero-art:after{font-size:57px}
+}
+[dir=rtl] .hero-art{right:auto;left:0;clip-path:ellipse(83% 83% at 22% 50%)}
+[dir=rtl] .hero-copy{text-align:right}
+@media(max-width:760px){[dir=rtl] .hero-art{clip-path:ellipse(92% 80% at 38% 76%)}}
