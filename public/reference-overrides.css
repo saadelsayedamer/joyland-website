@@ -310,3 +310,28 @@ body{background:#fff;font-family:'Nunito','Cairo',sans-serif}
     transform:none !important;
   }
 }
+
+
+/* Limit hero motion to the two headline lines only */
+.hero .eyebrow,
+.hero-copy p,
+.hero-cta{
+  animation:none !important;
+  transform:none !important;
+}
+.hero h1 span{
+  display:block;
+  animation:joyland-copy-wave 5.2s ease-in-out infinite;
+  animation-delay:.25s;
+}
+.hero h1 strong{
+  display:inline-block;
+  animation:joyland-copy-wave 5.2s ease-in-out infinite;
+  animation-delay:.75s;
+}
+@media(prefers-reduced-motion:reduce){
+  .hero h1 span,.hero h1 strong{
+    animation:none !important;
+    transform:none !important;
+  }
+}
