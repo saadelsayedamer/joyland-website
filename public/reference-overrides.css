@@ -372,3 +372,33 @@ body{background:#fff;font-family:'Nunito','Cairo',sans-serif}
 @media(prefers-reduced-motion:reduce){
   .hero h1 span,.hero h1 strong{animation:none !important;filter:none !important;transform:none !important}
 }
+
+
+/* Continuous premium motion for both headline lines — never settles */
+@keyframes joyland-welcome-loop{
+  0%,100%{opacity:1;transform:translate3d(0,0,0) scale(1);filter:drop-shadow(0 3px 8px rgba(0,20,45,.12))}
+  50%{opacity:1;transform:translate3d(0,-9px,0) scale(1.018);filter:drop-shadow(0 9px 16px rgba(0,20,45,.24))}
+}
+@keyframes joyland-brand-loop{
+  0%,100%{transform:translate3d(0,0,0) scale(1) rotate(0);text-shadow:2px 3px 0 #8d155d,0 5px 18px #001b35aa,0 0 8px rgba(255,121,215,.18)}
+  25%{transform:translate3d(0,-5px,0) scale(1.025) rotate(-.35deg);text-shadow:2px 3px 0 #8d155d,0 8px 22px #001b35aa,0 0 22px rgba(255,121,215,.6)}
+  50%{transform:translate3d(0,-9px,0) scale(1.04) rotate(0);text-shadow:2px 3px 0 #8d155d,0 10px 26px #001b35aa,0 0 28px rgba(255,121,215,.72)}
+  75%{transform:translate3d(0,-4px,0) scale(1.02) rotate(.35deg);text-shadow:2px 3px 0 #8d155d,0 7px 20px #001b35aa,0 0 18px rgba(255,121,215,.48)}
+}
+.hero h1 span{
+  display:block;
+  width:fit-content;
+  animation:joyland-welcome-loop 3.4s ease-in-out infinite !important;
+  animation-delay:0s !important;
+  will-change:transform,filter;
+}
+.hero h1 strong{
+  display:inline-block;
+  animation:joyland-brand-loop 3.1s ease-in-out infinite !important;
+  animation-delay:.35s !important;
+  will-change:transform,text-shadow;
+  transform-origin:50% 70%;
+}
+@media(prefers-reduced-motion:reduce){
+  .hero h1 span,.hero h1 strong{animation:none !important;filter:none !important;transform:none !important}
+}
