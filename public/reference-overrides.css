@@ -1,0 +1,237 @@
+/* Joyland reference redesign — bright, playful amusement-park direction */
+:root{
+  --pink:#ed0878;--blue:#159fdf;--navy:#102d63;--sky:#dff4ff;--ink:#102d5b;
+  --yellow:#ffd21f;--green:#45b96a;--shadow:0 10px 28px #16477b18;
+}
+body{background:#fff;font-family:'Nunito','Cairo',sans-serif}
+.header-wrap{top:18px;padding-inline:4.5vw}
+.site-header{max-width:1440px;height:94px;padding:8px 34px;background:#fffffff2;border:1px solid #fff;border-radius:60px;box-shadow:0 12px 34px #14558b20}
+.brand{width:190px}.brand img{width:164px;height:78px;object-fit:contain}
+.main-nav{gap:clamp(14px,2.4vw,36px);font-size:15px;color:#102d5b}
+.main-nav a{position:relative}.main-nav a:hover{color:var(--pink)}
+.main-nav a:hover:after{content:"";position:absolute;bottom:2px;left:0;right:0;height:3px;border-radius:5px;background:var(--pink)}
+.hero{
+  min-height:690px;height:min(790px,90vh);padding:155px 8.5vw 90px;
+  background:linear-gradient(180deg,#9edcff 0%,#dff5ff 65%,#fff 100%);
+}
+.hero-sky{
+  background:
+    radial-gradient(ellipse at 7% 22%,#fff 0 5%,transparent 5.5%),
+    radial-gradient(ellipse at 15% 19%,#fff 0 7%,transparent 7.5%),
+    radial-gradient(ellipse at 86% 13%,#fff 0 6%,transparent 6.5%),
+    radial-gradient(ellipse at 94% 18%,#fff 0 8%,transparent 8.5%),
+    linear-gradient(180deg,#8bd2ff55,transparent 70%);
+}
+.hero-copy{max-width:470px;margin-top:12px}
+.eyebrow{background:var(--pink);padding:10px 20px;font-size:14px;letter-spacing:.1px}
+.hero h1{font-size:clamp(52px,5.5vw,78px);line-height:.98;color:#102d63;letter-spacing:-1px;margin:22px 0 12px}
+.hero h1 strong{color:#ed0878;text-shadow:2px 3px 0 #fff,4px 5px 0 #ffca26}
+.hero-copy p{font-size:19px;line-height:1.5;color:#102d5b;font-weight:800}
+.hero-art{
+  right:0;top:0;width:60%;height:100%;opacity:1;clip-path:ellipse(83% 83% at 78% 50%);
+  background:
+    radial-gradient(ellipse at 80% 84%,#ffcb31 0 9%,transparent 9.5%),
+    radial-gradient(ellipse at 69% 76%,#f04b9c 0 7%,transparent 7.5%),
+    radial-gradient(ellipse at 60% 68%,#fff 0 3%,transparent 3.5%),
+    radial-gradient(ellipse at 42% 42%,#f8c4ef 0 10%,transparent 10.5%),
+    radial-gradient(ellipse at 54% 42%,#ffd84c 0 13%,transparent 13.5%),
+    linear-gradient(145deg,#68c9f5 0%,#d3f4ff 42%,#7bd2ee 70%,#28a8d8 100%);
+}
+.hero-art:before{
+  content:"";position:absolute;inset:0;
+  background:
+    linear-gradient(165deg,transparent 0 60%,#46b86c 60.5% 67%,transparent 67.5%),
+    radial-gradient(ellipse at 20% 85%,#54c46d 0 16%,transparent 16.5%),
+    radial-gradient(ellipse at 92% 78%,#49bd6b 0 18%,transparent 18.5%),
+    repeating-linear-gradient(90deg,transparent 0 12%,#ffffff18 12.2% 12.5%);
+}
+.hero-art:after{
+  content:"🎡   🏰   🎢\A   🎠   🎈";
+  white-space:pre;position:absolute;inset:0;display:flex;align-items:center;justify-content:center;
+  text-align:center;font-size:clamp(64px,8vw,118px);line-height:1.55;
+  text-shadow:0 8px 15px #14558b30;background:linear-gradient(90deg,#dff5ff30,transparent 55%);
+}
+.hero-spark{display:none}
+.hero-wave{height:48px}
+.quick-links{max-width:1320px;padding:28px 22px 38px}
+.quick-links a{min-height:112px;font-size:14px}
+.quick-icon{width:78px;height:78px;font-size:36px;background:#fff;box-shadow:0 4px 12px #16477b0d}
+.attractions-section{padding-top:62px;background:#eff9ff}
+.section-heading h2{font-size:clamp(36px,4vw,54px)}
+.filter-pills{margin:26px 0 32px}
+.filter{padding:12px 22px;border:1px solid #dce7f5;box-shadow:0 3px 9px #16477b0a}
+.attraction-grid{max-width:1360px;gap:20px}
+.attraction-card{border:2px solid #e5edf7;border-radius:22px;box-shadow:0 8px 20px #16477b14}
+.card-image{height:215px}
+.card-body{padding:18px 16px 21px}
+.card-body h3{font-size:23px}
+.card-body a{padding:10px 27px}
+.birthday-banner{margin:22px 4vw 58px;border-radius:25px;padding:28px 4vw}
+.about-art{background:linear-gradient(135deg,#c9efff,#fff1f8 55%,#fff7d7)}
+@media(max-width:1050px){
+  .site-header{padding:8px 22px}.brand{width:145px}.brand img{width:135px}
+  .hero-copy{max-width:410px}.hero-art{width:58%}
+}
+@media(max-width:760px){
+  .header-wrap{top:10px;padding:0 3vw}
+  .site-header{height:76px;border-radius:44px;padding:6px 14px;gap:10px}
+  .brand img{width:112px;height:60px}
+  .hero{min-height:790px;height:auto;padding:140px 7vw 315px;background:linear-gradient(180deg,#9bdcff,#e6f7ff 68%,#fff)}
+  .hero-copy{max-width:100%;margin:0}
+  .hero h1{font-size:clamp(48px,13vw,60px);line-height:1}
+  .hero-copy p{font-size:17px;max-width:350px}
+  .hero-art{top:auto;bottom:0;right:0;width:100%;height:325px;clip-path:ellipse(92% 80% at 62% 76%)}
+  .hero-art:after{font-size:70px;line-height:1.5}
+  .quick-links{padding:22px 10px 28px}
+  .quick-icon{width:62px;height:62px;font-size:29px}
+  .card-image{height:150px}
+}
+@media(max-width:420px){
+  .hero{min-height:760px;padding-bottom:300px}
+  .hero-art{height:305px}
+  .hero-art:after{font-size:57px}
+}
+[dir=rtl] .hero-art{right:auto;left:0;clip-path:ellipse(83% 83% at 22% 50%)}
+[dir=rtl] .hero-copy{text-align:right}
+@media(max-width:760px){[dir=rtl] .hero-art{clip-path:ellipse(92% 80% at 38% 76%)}}
+
+/* Reference-aligned page composition */
+.hero-art{background-image:linear-gradient(90deg,#dff5ff44,transparent 45%),url('https://images.unsplash.com/photo-1509233725247-49e657c54213?auto=format&fit=crop&w=1800&q=90');background-position:center;background-size:cover}
+.hero-art:after{content:none}
+.hero-center-logo{position:absolute;z-index:3;left:2%;top:29%;width:min(48%,560px);height:auto;object-fit:contain;filter:drop-shadow(0 10px 16px #12305a30)}
+.games-page{background:#f1faff}
+.games-hero{min-height:390px;padding:145px 5vw 42px;display:grid;grid-template-columns:1fr 1.25fr 1fr;align-items:center;gap:24px;background:linear-gradient(180deg,#a4dcff 0%,#e8f8ff 100%);overflow:hidden;position:relative}
+.games-hero-copy{text-align:center;position:relative;z-index:2}
+.games-hero-copy h1{font-family:'Baloo 2','Cairo',sans-serif;color:#ed0878;font-size:clamp(38px,4.5vw,62px);line-height:1.12;margin:12px 0;text-shadow:2px 3px #fff}
+.games-hero-copy p{font-size:18px;font-weight:800;color:#102d63;margin:0}
+.games-hero-art{height:260px;background-size:cover;background-position:center;border-radius:48% 48% 28% 28%;box-shadow:0 12px 30px #1b75a533}
+.games-kids{background-image:url('https://digital.ihg.com/is/image/ihg/holiday-inn-grantville-11223186113-4x3')}
+.games-castle{background-image:url('https://images.unsplash.com/photo-1564429238817-393bd4286b2d?auto=format&fit=crop&w=900&q=85')}
+.games-catalog{padding:30px 5vw 20px;background:#fff}
+.games-filters{display:flex;justify-content:center;gap:12px;flex-wrap:wrap;margin:0 auto 28px}
+.games-filters .filter{font-family:'Cairo',sans-serif;font-size:15px;padding:10px 22px}
+.games-grid{direction:rtl;grid-template-columns:repeat(4,minmax(0,1fr));max-width:1380px}
+.games-grid .card-image{height:205px}
+.games-grid .card-body{padding:14px 12px 18px}
+.games-grid .card-body h3{font-family:'Cairo',sans-serif;font-size:22px}
+.games-grid .card-body p{font-family:'Cairo',sans-serif;font-size:13px;min-height:24px}
+.games-grid .card-body a{font-family:'Cairo',sans-serif;font-size:13px}
+.games-birthday{direction:rtl;min-height:170px;background:linear-gradient(105deg,#e91e91,#8d26d9 55%,#4820a9);margin:22px 3vw 48px}
+.games-birthday h2{font-family:'Cairo',sans-serif}
+.games-birthday p,.games-birthday span{font-family:'Cairo',sans-serif}
+.games-contact{text-align:center;padding:42px 20px 58px;background:#eaf7ff}
+.games-contact h2{font-family:'Cairo',sans-serif;color:#102d63;font-size:34px;margin:0 0 8px}
+.games-contact p{font-family:'Cairo',sans-serif;color:#526888}
+.current{color:var(--pink);border-bottom:3px solid var(--pink)}
+@media(max-width:900px){
+ .games-hero{grid-template-columns:1fr 1.2fr;min-height:340px}
+ .games-castle{display:none}
+ .games-hero-art{height:220px}
+ .games-grid{grid-template-columns:repeat(2,minmax(0,1fr))}
+}
+@media(max-width:760px){
+ .hero-center-logo{left:24%;top:4%;width:53%}
+ .games-hero{grid-template-columns:1fr;gap:8px;padding:115px 5vw 25px;min-height:380px}
+ .games-hero-copy{grid-row:1}
+ .games-hero-copy h1{font-size:42px}
+ .games-hero-copy p{font-size:15px}
+ .games-hero-art{height:180px;width:85%;margin:auto}
+ .games-kids{display:block}
+ .games-grid{grid-template-columns:repeat(2,minmax(0,1fr));gap:12px}
+ .games-grid .card-image{height:145px}
+ .games-grid .card-body h3{font-size:17px}
+ .games-grid .card-body p{font-size:11px;min-height:36px}
+ .games-filters .filter{font-size:12px;padding:8px 12px}
+ .games-birthday{margin:14px 3vw 30px;text-align:center}
+ .games-birthday .birthday-art{font-size:42px}
+ .games-birthday h2{font-size:25px}
+ .games-birthday p{font-size:13px}
+}
+@media(max-width:420px){.games-grid .card-image{height:125px}.games-grid .card-body h3{font-size:15px}}
+
+
+/* JoyLand vivid mobile-first hero refresh */
+.hero{
+  min-height:780px;
+  height:auto;
+  padding:150px 7vw 250px;
+  background:linear-gradient(180deg,#039ee8 0%,#57c8ff 56%,#e9f9ff 100%);
+  color:#fff;
+}
+.hero-sky{
+  z-index:2;
+  background:
+    radial-gradient(ellipse at 7% 20%,#fff 0 4%,transparent 4.8%),
+    radial-gradient(ellipse at 15% 17%,#fff 0 6%,transparent 6.8%),
+    radial-gradient(ellipse at 87% 14%,#fff 0 5%,transparent 5.8%),
+    radial-gradient(ellipse at 94% 20%,#fff 0 7%,transparent 7.8%),
+    linear-gradient(180deg,#7ed5ff50,transparent 72%);
+  pointer-events:none;
+}
+.hero-copy{z-index:4;max-width:560px;margin:18px 0 0}
+.eyebrow{font-size:15px;padding:12px 22px;box-shadow:0 8px 22px #97004444}
+.hero h1{color:#fff;text-shadow:0 4px 16px #00558d70}
+.hero h1 strong{color:#ff59c8;text-shadow:2px 3px 0 #fff,4px 6px 0 #e9007b66}
+.hero-copy p{color:#fff;text-shadow:0 2px 9px #004b7d80;font-size:19px;line-height:1.5}
+.hero-art{
+  z-index:1;inset:0;width:100%;height:100%;right:0;top:0;bottom:auto;
+  clip-path:none;opacity:1;
+  background:
+    linear-gradient(180deg,#008bd4a8 0%,#007fc566 48%,#073f2d18 76%,#0b572e28 100%),
+    url('https://images.unsplash.com/photo-1509233725247-49e657c54213?auto=format&fit=crop&w=1800&q=90') center 55%/cover no-repeat;
+}
+.hero-art:before{
+  content:"";position:absolute;inset:0;
+  background:linear-gradient(180deg,#008bd433 0%,transparent 55%,#fff0 72%,#064c2b20 100%);
+}
+.hero-art:after{content:none}
+.hero-center-logo{
+  position:absolute;left:50%;top:auto;bottom:18px;transform:translateX(-50%);
+  width:min(48%,340px);height:auto;z-index:5;object-fit:contain;
+  filter:drop-shadow(0 10px 18px #12305a55);
+}
+.hero-wave{z-index:6;height:62px;background:#fff}
+.hero-spark{display:none}
+.header-wrap{top:16px;padding:0 3vw;z-index:20}
+.site-header{
+  max-width:1440px;height:88px;padding:7px 26px;
+  background:#222a30ed;border:1px solid #ffffffa6;border-radius:60px;
+  box-shadow:0 10px 32px #001d3b40;
+}
+.brand{width:190px}.brand img{width:164px;height:76px;object-fit:contain}
+.main-nav{color:#fff}
+.language-toggle{color:#fff;font-weight:900}
+.menu-toggle{background:#ed0878;border-radius:16px;min-width:68px;min-height:68px}
+.quick-links{background:#fff}
+.attractions-section{background:#eef9ff}
+.birthday-banner{background:linear-gradient(110deg,#ff1687,#b51fe0 58%,#5428cf)}
+@media(max-width:1050px){
+  .hero{min-height:760px;padding:145px 6vw 245px}
+  .hero-copy{max-width:470px}
+}
+@media(max-width:760px){
+  .header-wrap{top:10px;padding:0 3vw}
+  .site-header{height:76px;padding:6px 14px;gap:8px;border-radius:44px}
+  .brand{width:auto}.brand img{width:112px;height:60px}
+  .menu-toggle{display:block;min-width:60px;min-height:60px;padding:8px 14px}
+  .main-nav{display:none;position:absolute;top:84px;left:4vw;right:4vw;background:#222a30;border:1px solid #ffffff70;border-radius:22px;padding:18px;box-shadow:0 12px 28px #001d3b55;flex-direction:column;align-items:stretch;gap:4px}
+  .main-nav.open{display:flex}
+  .main-nav a{padding:12px;border-bottom:1px solid #ffffff20}
+  .hero{min-height:830px;height:auto;padding:132px 7vw 245px;display:block;background:#079fe9}
+  .hero-copy{max-width:100%;margin:0;text-align:center}
+  .eyebrow{font-size:13px;line-height:1.45}
+  .hero h1{font-size:clamp(48px,12vw,62px);line-height:1;margin:20px 0 12px}
+  .hero-copy p{font-size:17px;max-width:370px;margin:14px auto 22px}
+  .hero-art{inset:0;width:100%;height:100%;clip-path:none;background-position:center 58%}
+  .hero-center-logo{width:min(55%,240px);bottom:20px}
+  .hero-wave{height:48px}
+  .quick-links{padding:20px 10px 28px}
+  .quick-icon{width:62px;height:62px;font-size:29px}
+  .card-image{height:150px}
+}
+@media(max-width:420px){
+  .hero{min-height:790px;padding-bottom:220px}
+  .hero-center-logo{width:58%;bottom:12px}
+}
+[dir=rtl] .hero-copy{text-align:right}
+@media(max-width:760px){[dir=rtl] .hero-copy{text-align:center}}
