@@ -608,3 +608,19 @@ body{background:#fff;font-family:'Nunito','Cairo',sans-serif}
 
 /* Dedicated attraction detail pages */
 :root{--ferris-image:url('https://images.unsplash.com/photo-1509233725247-49e657c54213?auto=format&fit=crop&w=1200&q=90');--castle-image:url('https://images.unsplash.com/photo-1564429238817-393bd4286b2d?auto=format&fit=crop&w=1200&q=90');--slides-image:url('https://images.unsplash.com/photo-1560089000-7433a4ebbd64?auto=format&fit=crop&w=1200&q=90');--clown-image:url('https://images.unsplash.com/photo-1503095396549-807759245b35?auto=format&fit=crop&w=1200&q=90')}
+/* Birthday banner: replace emoji decorations with a right-side kids party photo */
+.birthday-banner{position:relative;isolation:isolate;overflow:hidden}
+.birthday-banner::before{
+  content:"";position:absolute;z-index:0;top:0;right:0;width:49%;height:100%;
+  background-image:url('https://images.unsplash.com/photo-1765530950709-67e6af4ce3ad?auto=format&fit=crop&fm=jpg&ixlib=rb-4.1.0&q=82&w=1400');
+  background-size:cover;background-position:center 48%;background-repeat:no-repeat;
+  -webkit-mask-image:linear-gradient(to left,#000 48%,transparent 100%);
+  mask-image:linear-gradient(to left,#000 48%,transparent 100%);
+  pointer-events:none
+}
+.birthday-banner>*{position:relative;z-index:1}
+.birthday-banner .birthday-art{display:none}
+@media(max-width:760px){
+  .birthday-banner::before{width:58%;opacity:.55;background-position:center}
+  .birthday-banner{padding-top:28px;padding-bottom:28px}
+}
