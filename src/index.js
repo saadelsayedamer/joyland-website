@@ -32,7 +32,14 @@ const MAINTENANCE_HTML = `<!doctype html>
 </html>`;
 
 export default {
-  async fetch() {
+  async fetch(request, env) {
+    const url = new URL(request.url);
+
+    // Keep the site in maintenance mode, but allow the favicon static asset through.
+    if (url.pathname === "/favicon.png") {
+      return env.ASSETS.fetch(request);
+    }
+
     return new Response(MAINTENANCE_HTML, {
       status: 503,
       headers: {
